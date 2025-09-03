@@ -112,8 +112,8 @@
 def example_gen(n):
     while n > 0:
         print('Output from while')
-        yield n
-        n -= 2
+        yield n     # <-- pause here, give n, remember position
+        n -= 2        # <-- resume from here on next call
 
 
 gen1 = example_gen(8)
